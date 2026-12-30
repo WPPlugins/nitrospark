@@ -8,6 +8,7 @@ $baseDir = dirname($vendorDir);
 return array(
     'NitroSpark\\Routes\\' => array($baseDir . '/includes/Routes'),
     'NitroSpark\\Libs\\API\\' => array($baseDir . '/libs/API'),
+    'NitroSpark\\Insights\\' => array($baseDir . '/includes/Insights'),
     'NitroSpark\\Core\\' => array($baseDir . '/includes/Core'),
     'NitroSpark\\Controllers\\' => array($baseDir . '/includes/Controllers'),
     'NitroSpark\\Admin\\' => array($baseDir . '/includes/Admin'),

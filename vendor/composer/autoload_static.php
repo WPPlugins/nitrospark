@@ -15,6 +15,7 @@ class ComposerStaticInit875260ab3fb88adff059cfde30eeacf7
         array (
             'NitroSpark\\Routes\\' => 18,
             'NitroSpark\\Libs\\API\\' => 20,
+            'NitroSpark\\Insights\\' => 20,
             'NitroSpark\\Core\\' => 16,
             'NitroSpark\\Controllers\\' => 23,
             'NitroSpark\\Admin\\' => 17,
@@ -29,6 +30,10 @@ class ComposerStaticInit875260ab3fb88adff059cfde30eeacf7
         'NitroSpark\\Libs\\API\\' =>
         array (
             0 => __DIR__ . '/../..' . '/libs/API',
+        ),
+        'NitroSpark\\Insights\\' =>
+        array (
+            0 => __DIR__ . '/../..' . '/includes/Insights',
         ),
         'NitroSpark\\Core\\' =>
         array (
@@ -50,12 +55,20 @@ class ComposerStaticInit875260ab3fb88adff059cfde30eeacf7
         'NitroSpark\\Admin\\Menu' => __DIR__ . '/../..' . '/includes/Admin/Menu.php',
         'NitroSpark\\Controllers\\Auth\\Actions' => __DIR__ . '/../..' . '/includes/Controllers/Auth/Actions.php',
         'NitroSpark\\Controllers\\NitroSpark\\Auth' => __DIR__ . '/../..' . '/includes/Controllers/NitroSpark/Auth.php',
+        'NitroSpark\\Controllers\\NitroSpark\\Insights' => __DIR__ . '/../..' . '/includes/Controllers/NitroSpark/Insights.php',
+        'NitroSpark\\Controllers\\NitroSpark\\InsightsSettings' => __DIR__ . '/../..' . '/includes/Controllers/NitroSpark/InsightsSettings.php',
         'NitroSpark\\Controllers\\NitroSpark\\Media' => __DIR__ . '/../..' . '/includes/Controllers/NitroSpark/Media.php',
         'NitroSpark\\Controllers\\NitroSpark\\Posts' => __DIR__ . '/../..' . '/includes/Controllers/NitroSpark/Posts.php',
         'NitroSpark\\Controllers\\NitroSpark\\Taxonomy' => __DIR__ . '/../..' . '/includes/Controllers/NitroSpark/Taxonomy.php',
         'NitroSpark\\Controllers\\NitroSpark\\WooCommerce' => __DIR__ . '/../..' . '/includes/Controllers/NitroSpark/WooCommerce.php',
         'NitroSpark\\Core\\Api' => __DIR__ . '/../..' . '/includes/Core/Api.php',
         'NitroSpark\\Core\\ServiceUser' => __DIR__ . '/../..' . '/includes/Core/ServiceUser.php',
+        'NitroSpark\\Insights\\Hit' => __DIR__ . '/../..' . '/includes/Insights/Hit.php',
+        'NitroSpark\\Insights\\Sales' => __DIR__ . '/../..' . '/includes/Insights/Sales.php',
+        'NitroSpark\\Insights\\Schema' => __DIR__ . '/../..' . '/includes/Insights/Schema.php',
+        'NitroSpark\\Insights\\Settings' => __DIR__ . '/../..' . '/includes/Insights/Settings.php',
+        'NitroSpark\\Insights\\Tracker' => __DIR__ . '/../..' . '/includes/Insights/Tracker.php',
+        'NitroSpark\\Insights\\Traffic' => __DIR__ . '/../..' . '/includes/Insights/Traffic.php',
         'NitroSpark\\Libs\\API\\ApiRouteException' => __DIR__ . '/../..' . '/libs/API/ApiRouteException.php',
         'NitroSpark\\Libs\\API\\Config' => __DIR__ . '/../..' . '/libs/API/Config.php',
         'NitroSpark\\Libs\\API\\Route' => __DIR__ . '/../..' . '/libs/API/Route.php',
